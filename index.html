@@ -3,9 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
     <title>TOP-Admin-Dashboard</title>
 </head>
 <body>
-    
+    <div class="container">
+        <div class="sidebar">
+            <img class="logo" src="./assets/logo.png">
+            <h1>Sidebar</h1>
+            <ul class="nav-links">
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Home</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Profile</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Messages</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">History</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Tasks</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Communities</a></li>
+            </ul>
+            <ul class="help-links">
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Settings</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Support</a></li>
+                <li><img class="icon" src="./assets/logo.png"><a href="#">Security</a></li>
+            </ul>
+        </div>
+        <div class="header">
+            <div class="search-bar">
+                <img class="search-icon" src="./assets/magnifying-glass.png">
+                <input id="search" type="text" name="search" placeholder="Search...">                
+            </div>
+            <div class="user-card">                
+                <a href="#"><img class="notification" src="./assets/notification-bell.png"></a>
+                <img class="icon" src="./assets/logo.png"> 
+                <p class="author-name">Brian Argenti</p>
+            </div>
+            <div class="greeting">                
+                <!--Greeting w/logo author name & @handle)-->
+                <img class="icon" src="./assets/logo.png">
+                <p>Greetings,</p>
+                <h2>Brian Argenti</h2>
+                <p>@brianargenti</p>
+            </div>
+            <div class="buttons">
+                <!--New button-->
+                <!--Upload button-->
+                <!--Share button-->
+            </div>
+        </div>
+        <div class="main-content">
+            <h1>Main Content</h1>
+        </div>
+        <div class="side-content">
+            <h1>Side Content</h1>
+        </div>
+    </div>    
 </body>
 </html>
